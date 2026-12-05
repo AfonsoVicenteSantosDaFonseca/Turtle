@@ -8,7 +8,7 @@ def poligon(point, size, sides): #poligon func
 point1 = turtle.Turtle()
 point1.speed(0) #max speed
 poligon(point1, 100, 3) #triangle 100 px 
-poligon(point1, 100, 4) #cube     100 px 
+poligon(point1, 100, 4) #square   100 px 
 poligon(point1, 100, 5) #pentagon 100 px 
 poligon(point1, 100, 6) #hexagon  100 px 
 poligon(point1, 100, 7) #poligon  100 px 

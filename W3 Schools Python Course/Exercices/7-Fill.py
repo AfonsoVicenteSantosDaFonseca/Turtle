@@ -39,6 +39,6 @@ point4.end_fill() #to end a fill area
 
 point5 = turtle.Turtle()
 point5.goto(150, 150)
-point5.dot(20, "yellow")#create a dot where the point is at
+point5.dot(20, "#D91279")#create a dot where the point is at
 
 turtle.done()

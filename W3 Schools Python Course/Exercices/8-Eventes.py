@@ -1,0 +1,35 @@
+import turtle
+
+point1 = turtle.Turtle() 
+action1 = turtle.Screen() #creates the window (normally comes with the turtle)
+
+def right(): #move the arrow func
+    point1.setheading(0)
+    point1.forward(25)
+
+def up(): #move the arrow func
+    point1.setheading(90)
+    point1.forward(25)
+
+def left(): #move the arrow func
+    point1.setheading(180)
+    point1.forward(25)
+
+def down(): #move the arrow func
+    point1.setheading(270)
+    point1.forward(25)
+
+
+action1.onkey(right, "d") #links the key("d") to the function(right())
+action1.onkey(up, "w") #links "w" to up()
+action1.onkey(left, "a") #links "a" to left()
+action1.onkey(down, "s") #links "s" to down()
+action1.listen() #makes the window
+
+point2 = turtle.Turtle()
+action2 = turtle.Screen()
+
+action2.onclick(point2.goto)
+action2.listen()
+
+turtle.done()

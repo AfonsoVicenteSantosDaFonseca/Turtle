@@ -29,7 +29,12 @@ action1.listen() #makes the window
 point2 = turtle.Turtle()
 action2 = turtle.Screen()
 
-action2.onclick(point2.goto)
+def draw_dot(x, y):
+    point2.penup()
+    point2.goto(x, y)
+    point2.dot(20, "red")
+
+action2.onclick(draw_dot)
 action2.listen()
 
 turtle.done()

@@ -38,19 +38,34 @@ action1.onkey(doing_second_animation, "2")
 def caule_flor():
     point = turtle.Turtle()
     point.hideturtle()
-    point.color("#007e3d")
+    point.color("#00b658")
     point.speed(0)
+    point.pensize(2)
+
+    glow = turtle.Turtle()
+    glow.hideturtle()
+    glow.color("#007e3d")
+    glow.speed(0)
+    glow.pensize(5)
+    
     for x in range(30):
         point.penup()
+        glow.penup()
         
         goto = random.randint(0,10) - 5
         arc = random.randint(0,3) - 1.5
         size = random.randint(0,50) - 25
 
+        glow.goto((-50 - goto),(-300 - goto))
+        glow.pendown()
+        glow.setheading(60 - arc)
+        glow.circle((650 - size), (35))
+
         point.goto((-50 - goto),(-300 - goto))
         point.pendown()
         point.setheading(60 - arc)
         point.circle((650 - size), (35))
+
 
 
 def animation_flor():

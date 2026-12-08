@@ -2,6 +2,7 @@ import turtle
 import random
 
 screen = turtle.Screen()
+turtle. bgcolor("black")
 
 point1 = turtle.Turtle()
 point1.hideturtle()

@@ -8,5 +8,5 @@ This repository will have my train in turtle
 So I started with the curse from W3 Schools\
 
 ###1º--- Intro
-The result was:
+The result was:\
 ![image alt](https://github.com/AfonsoVicenteSantosDaFonseca/Turtle/blob/a53a0b4e8bd2e731cb7c76b9cde1d39d6f76eda8/images/1-Intro.png))

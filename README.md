@@ -20,7 +20,7 @@ The result was:
 ### 2º - Move and Turn
 [2-Move_and_Turn.py code is here](https://github.com/AfonsoVicenteSantosDaFonseca/Turtle/blob/396f06784975780e3502fa3b387f74ad4d6cfd00/W3%20Schools%20Python%20Course/Exercices/2-Move_and_Turn.py)
 
-In the second module i learned how to use **backwards(*px*)** (the opposite of **forward(*px*)**), how to make turns, with **right(*angle*)** and **left(*angle*)**, and how to slow or speed the turtle with **speed(*value*)**
+In the second module I learned how to use **backwards(*px*)** (the opposite of **forward(*px*)**), how to make turns, with **right(*angle*)** and **left(*angle*)**, and how to slow or speed the turtle with **speed(*value*)**
 
 The result was:
 
@@ -28,6 +28,11 @@ The result was:
 
 ### 3º - Pen
 [3-Pen.py code is here](https://github.com/AfonsoVicenteSantosDaFonseca/Turtle/blob/396f06784975780e3502fa3b387f74ad4d6cfd00/W3%20Schools%20Python%20Course/Exercices/3-Pen.py)
+
+In the third module I learned how to change the point in various ways/
+You can use **penup()** to make the point disappear, and **pendown()** to make it appear again/
+To change the size we use **pensize(*px*)**
+
 
 The result was:
 

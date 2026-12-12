@@ -106,9 +106,9 @@ This are projects that I did after de **W3 Schools Course**, and I just did them
 
 This first project can change animations, depending on the last key you touched, I wanted to do like flowers but I have no time because of school...\
 At least I trained a bit my skills in Turtle
-1ª animation - a line to the right
-2ª animation - a line to da left
-3ª animation - a stem from a flower
+- 1ª animation - a line to the right
+- 2ª animation - a line to da left
+- 3ª animation - a stem from a flower
 
 The result of the third animation was:
 
@@ -117,5 +117,18 @@ The result of the third animation was:
 # I don't know
 [I don't know.py](https://github.com/AfonsoVicenteSantosDaFonseca/Turtle/blob/52290ad4a5ee7a0562c4784e65450e6c7f8375d4/i%20don't%20know.py)
 
+I really didn't know what I was doing in here, because I did it at school in my book, when I didn't had my math class\
+So I just did what came to my head
+
+The result was:
+
+![image alt](https://github.com/AfonsoVicenteSantosDaFonseca/Turtle/blob/8036381df7fff181bd38003dadff49bc198f2268/images/i%20don't%20know.png)
+
 # Testing_file
 [Testing_file](https://github.com/AfonsoVicenteSantosDaFonseca/Turtle/blob/52290ad4a5ee7a0562c4784e65450e6c7f8375d4/testing_file.py)
+
+In this file, i was just testing, the last thing that I tested was a loop to make shapes that rotate
+
+the result was:
+
+![image alt](https://github.com/AfonsoVicenteSantosDaFonseca/Turtle/blob/8036381df7fff181bd38003dadff49bc198f2268/images/testing_file.png)

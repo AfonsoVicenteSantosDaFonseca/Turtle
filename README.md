@@ -96,3 +96,26 @@ If the frame rate is 0 (**tracer(0)**) you can update it with **update()**.
 The result was:
 
 ![image alt](https://github.com/AfonsoVicenteSantosDaFonseca/Turtle/blob/396f06784975780e3502fa3b387f74ad4d6cfd00/images/9-Animation.png)
+
+## Another Projects
+
+This are projects that I did after de **W3 Schools Course**, and I just did them because I wanted
+
+# Changing Animations
+[Changing Animations.py](https://github.com/AfonsoVicenteSantosDaFonseca/Turtle/blob/52290ad4a5ee7a0562c4784e65450e6c7f8375d4/changing%20animations.py)
+
+This first project can change animations, depending on the last key you touched, I wanted to do like flowers but I have no time because of school...\
+At least I trained a bit my skills in Turtle
+1ª animation - a line to the right
+2ª animation - a line to da left
+3ª animation - a stem from a flower
+
+The result of the third animation was:
+
+![image alt](https://github.com/AfonsoVicenteSantosDaFonseca/Turtle/blob/52290ad4a5ee7a0562c4784e65450e6c7f8375d4/images/Changing%20animations.png)
+
+# I don't know
+[I don't know.py](https://github.com/AfonsoVicenteSantosDaFonseca/Turtle/blob/52290ad4a5ee7a0562c4784e65450e6c7f8375d4/i%20don't%20know.py)
+
+# Testing_file
+[Testing_file](https://github.com/AfonsoVicenteSantosDaFonseca/Turtle/blob/52290ad4a5ee7a0562c4784e65450e6c7f8375d4/testing_file.py)
